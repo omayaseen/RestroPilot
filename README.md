@@ -147,21 +147,31 @@ RestroPilot enforces tenant and branch isolation across three independent layers
 
 ## Screenshots & Visual Showcase
 
-> **Portfolio Placeholder**: Capture fresh screenshots of the running local app and save them to `docs/screenshots/`, then embed them here before publishing the repository publicly.
+Real screenshots captured directly from the running application using the seeded synthetic Kozhikode demo dataset. Full-resolution copies, mobile captures, and ready-to-use portfolio metadata live in [`portfolio-assets/restropilot/`](portfolio-assets/restropilot/) — see [IMAGE_INDEX.md](portfolio-assets/restropilot/IMAGE_INDEX.md) and [PROJECT_DETAILS.md](portfolio-assets/restropilot/PROJECT_DETAILS.md).
 
-| Screenshot Slot | Planned File | View to Capture |
-| --- | --- | --- |
-| Customer Marketplace | `docs/screenshots/marketplace-home.png` | Desktop `/` discovery page showing restaurant cards, search, and filters |
-| Menu & Customization | `docs/screenshots/restaurant-menu-customization.png` | `/restaurants/:slug` with sticky category bar and item customization modal |
-| Guest QR Table Ordering | `docs/screenshots/guest-qr-ordering.png` | Mobile (`390×844`) `/dine/:token` active table session menu & cart |
-| Owner Analytics Dashboard | `docs/screenshots/owner-analytics-dashboard.png` | `/workspace` revenue cards, order breakdown charts, and branch selector |
-| Floor Plan Designer | `docs/screenshots/floor-plan-designer.png` | Interactive layout editor with floors, sections, tables, and version panel |
-| Live Floor Operations | `docs/screenshots/live-floor-operations.png` | Read-only waiter floor map displaying live occupied/reserved/available states |
-| Kitchen Display System | `docs/screenshots/kitchen-display-system.png` | KDS `Incoming`, `Preparing`, and `Ready` columns with timers |
-| Cashier POS & Billing | `docs/screenshots/cashier-pos-billing.png` | POS order creation and billing/manual payment confirmation view |
-| Platform Admin Console | `docs/screenshots/platform-admin-console.png` | `/admin/applications` onboarding queue and platform-wide metrics |
+### Customer Marketplace & Guest QR Ordering
 
-*Tip: Avoid capturing real credentials, `.env` files, or private browser bookmarks in screenshots.*
+| Customer Marketplace | Menu & Item Customization | Account-Free Guest QR (`T1`) |
+| :---: | :---: | :---: |
+| ![RestroPilot Customer Marketplace](portfolio-assets/restropilot/screenshots/01-customer-marketplace.png) | ![Restaurant Menu & Item Customization Modal](portfolio-assets/restropilot/screenshots/02-restaurant-menu-customization.png) | ![Account-Free Guest QR Table Ordering](portfolio-assets/restropilot/screenshots/03-guest-qr-ordering.png) |
+
+### Owner Workspace, Floor Plans & Live Operations
+
+| Owner Overview Dashboard | Visual Floor Plan Designer | Live Floor Operations |
+| :---: | :---: | :---: |
+| ![Owner Overview Dashboard & Analytics](portfolio-assets/restropilot/screenshots/04-owner-dashboard-analytics.png) | ![Visual Floor Plan Designer](portfolio-assets/restropilot/screenshots/05-floor-plan-designer.png) | ![Live Floor Operations Map](portfolio-assets/restropilot/screenshots/06-live-floor-operations.png) |
+
+### Kitchen Display, Cashier POS & Platform Admin
+
+| Kitchen Display System (KDS) | Cashier POS Terminal | Platform Admin Console |
+| :---: | :---: | :---: |
+| ![Kitchen Display System (KDS)](portfolio-assets/restropilot/screenshots/07-kitchen-display-system.png) | ![Cashier POS Terminal & Ticket](portfolio-assets/restropilot/screenshots/08-cashier-pos-billing.png) | ![Platform Admin Analytics Console](portfolio-assets/restropilot/screenshots/09-platform-admin-console.png) |
+
+### Responsive Mobile Views (`390×844` viewport)
+
+| Marketplace | Guest QR Ordering | Live Order Tracking | Owner Dashboard |
+| :---: | :---: | :---: | :---: |
+| <img src="portfolio-assets/restropilot/mobile/01-mobile-marketplace.png" alt="Mobile Marketplace" width="180" /> | <img src="portfolio-assets/restropilot/mobile/02-mobile-guest-qr-ordering.png" alt="Mobile Guest QR Ordering" width="180" /> | <img src="portfolio-assets/restropilot/mobile/03-mobile-customer-order-tracking.png" alt="Mobile Order Tracking" width="180" /> | <img src="portfolio-assets/restropilot/mobile/04-mobile-owner-dashboard.png" alt="Mobile Owner Dashboard" width="180" /> |
 
 ---
 
