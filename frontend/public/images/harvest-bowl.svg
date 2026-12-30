@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Harvest Grain Bowl">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#FFF9F0"/>
+      <stop offset="65%" stop-color="#F2E4CE"/>
+      <stop offset="100%" stop-color="#E2CBB0"/>
+    </radialGradient>
+    <radialGradient id="bowl" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#EFE7DB"/>
+      <stop offset="100%" stop-color="#D7C7B2"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#5C3D24" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="316" rx="220" ry="200" fill="url(#bowl)" filter="url(#sh)"/>
+  <ellipse cx="400" cy="306" rx="184" ry="168" fill="#FAF2E4" stroke="#E4D6C3" stroke-width="4"/>
+  <!-- Farro base -->
+  <ellipse cx="400" cy="308" rx="166" ry="150" fill="#D5B486"/>
+  <!-- Greens -->
+  <g fill="#4D7C3E">
+    <path d="M270 250 C255 205, 315 182, 355 220 C340 265, 295 278, 270 250Z"/>
+    <path d="M312 225 C315 178, 378 168, 405 210 C384 248, 336 254, 312 225Z" fill="#5E8F49"/>
+    <path d="M250 305 C235 268, 282 246, 322 280 C306 322, 268 334, 250 305Z" fill="#3F6B34"/>
+  </g>
+  <!-- Roasted sweet potatoes -->
+  <g fill="#EA6A1A">
+    <rect x="422" y="206" width="54" height="44" rx="12" transform="rotate(-14 449 228)"/>
+    <rect x="468" y="246" width="52" height="42" rx="12" transform="rotate(18 494 267)" fill="#DC5814"/>
+    <rect x="434" y="286" width="48" height="40" rx="10" transform="rotate(-8 458 306)" fill="#F07B2E"/>
+  </g>
+  <!-- Sliced avocado -->
+  <g fill="#8FB944" stroke="#6E962E" stroke-width="3">
+    <ellipse cx="322" cy="356" rx="46" ry="22" transform="rotate(28 322 356)"/>
+    <ellipse cx="348" cy="378" rx="46" ry="22" transform="rotate(20 348 378)" fill="#9EC750"/>
+    <ellipse cx="378" cy="392" rx="44" ry="20" transform="rotate(10 378 392)" fill="#ADD160"/>
+  </g>
+  <!-- Chickpeas & pomegranate -->
+  <g fill="#C98A3A">
+    <circle cx="430" cy="364" r="14"/><circle cx="458" cy="354" r="13"/><circle cx="448" cy="382" r="13"/>
+    <circle cx="484" cy="366" r="14"/><circle cx="472" cy="336" r="12"/><circle cx="412" cy="338" r="13"/>
+  </g>
+  <g fill="#9F2433">
+    <circle cx="384" cy="274" r="6"/><circle cx="398" cy="264" r="5"/><circle cx="408" cy="282" r="6"/>
+    <circle cx="370" cy="296" r="5"/><circle cx="394" cy="306" r="5"/><circle cx="424" cy="260" r="5"/>
+  </g>
+  <!-- Tahini drizzle -->
+  <path d="M310 278 Q380 296 420 270 T500 318" fill="none" stroke="#FFF6E5" stroke-width="11" stroke-linecap="round" opacity="0.92"/>
+  <path d="M294 316 Q356 340 416 322 T490 348" fill="none" stroke="#FFF6E5" stroke-width="8" stroke-linecap="round" opacity="0.88"/>
+  <!-- Sesame seeds -->
+  <g fill="#4A3423">
+    <circle cx="364" cy="316" r="2.5"/><circle cx="388" cy="310" r="2.5"/><circle cx="404" cy="322" r="2.5"/>
+    <circle cx="444" cy="292" r="2.5"/><circle cx="468" cy="302" r="2.5"/><circle cx="332" cy="288" r="2.5"/>
+  </g>
+</svg>

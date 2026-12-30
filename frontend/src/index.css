@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-rp-primary: #1e3a8a;
+  --color-rp-primary-dark: #172554;
+  --color-rp-primary-soft: #eff6ff;
+  --color-rp-bg: #f8fafc;
+  --color-rp-surface: #ffffff;
+  --color-rp-warm: #f1f5f9;
+  --color-rp-border: #e2e8f0;
+  --color-rp-ink: #0f172a;
+  --color-rp-muted: #64748b;
+}
+
+:root {
+  color-scheme: light;
+  --rp-primary: #1e3a8a;
+  --rp-primary-hover: #172554;
+  --rp-bg: #f8fafc;
+  --rp-surface: #ffffff;
+  --rp-warm: #f1f5f9;
+  --rp-border: #e2e8f0;
+  --rp-ink: #0f172a;
+  --rp-muted: #64748b;
+}
+
+html,
+body {
+  background-color: var(--rp-bg);
+  color: var(--rp-ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Selective glassmorphism for top chrome, floating cart bars & drawers */
+.rp-glass {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-color: rgba(226, 232, 240, 0.9);
+}
+
+.rp-glass-white {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.rp-dock-glass {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow:
+    0 12px 32px -8px rgba(15, 23, 42, 0.14),
+    0 2px 6px rgba(15, 23, 42, 0.05);
+}
+
+/* Soft realistic card elevation */
+.rp-card {
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.07);
+  box-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.04),
+    0 8px 24px -10px rgba(15, 23, 42, 0.07);
+}
+
+.rp-card-hover {
+  transition:
+    transform 260ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 260ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 200ms ease;
+}
+
+.rp-card-hover:hover {
+  transform: translateY(-3px);
+  border-color: #93c5fd;
+  box-shadow:
+    0 6px 14px -4px rgba(15, 23, 42, 0.06),
+    0 18px 36px -14px rgba(30, 58, 138, 0.16);
+}
+
+/* Tactile button & trailing arrow affordances */
+.rp-btn-tactile {
+  transition:
+    transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 180ms ease,
+    box-shadow 180ms ease,
+    border-color 180ms ease;
+}
+
+.rp-btn-tactile:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.rp-arrow-hover {
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .rp-arrow-hover,
+.rp-btn-tactile:hover .rp-arrow-hover {
+  transform: translateX(3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rp-card-hover,
+  .rp-card-hover:hover,
+  .rp-btn-tactile,
+  .rp-btn-tactile:active,
+  .rp-arrow-hover {
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* Form controls */
+.rp-input {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #0f172a;
+  transition:
+    border-color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.rp-input:focus {
+  outline: none;
+  border-color: #1e3a8a;
+  box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.14);
+}
+
+.rp-input::placeholder {
+  color: #94a3b8;
+}
+
+/* Subtle slate scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 9999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #94a3b8;
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+/* Receipt print support */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .rp-printable-receipt,
+  .rp-printable-receipt * {
+    visibility: visible;
+  }
+  .rp-printable-receipt {
+    position: fixed;
+    inset: 0;
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding: 24px !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .rp-no-print {
+    display: none !important;
+  }
+}
